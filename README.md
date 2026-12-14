@@ -64,5 +64,131 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Clarm is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://www.clarm.com
+Clarm provides AI coworker platform enabling operational teams to automate recurring manual workflows. Their Atlas product lets users build, deploy, and monitor AI agents that interact with enterprise systems, offering audit trails, compliance approvals, and integrations with tools like Microsoft Teams, Slack, and 30+ data connectors. Founded in 2024 and backed by Y Combinator, Clarm focuses on secure, SOC 2 Type II, HIPAA, and GDPR‑compliant deployments for large enterprises.
+
+**Areas:** Company · AI · Automation · Enterprise · Compliance
+
+## Clarm on APIs.io
+
+Everything profiled for Clarm is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/clarm/](https://apis.io/providers/clarm/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Clarm Agent API](https://apis.io/apis/clarm/clarm-agent-api/) — Ask Clarm questions in natural language and get an answer with source citations.
+- [Clarm Analytics API](https://apis.io/apis/clarm/clarm-analytics-api/) — Widget and site analytics ingestion plus the region an analytics client should use.
+- [Clarm Discovery API](https://apis.io/apis/clarm/clarm-discovery-api/) — Machine-readable descriptions of the site and this API.
+- [Clarm Signup API](https://apis.io/apis/clarm/clarm-signup-api/) — Waitlist and demo-booking entry points for the commercial motion.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Clarm Agentic Access](https://apis.io/agentic-access/clarm/clarm-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AgentChatRequest](https://apis.io/schemas/clarm/clarm-agent-chat-request/)
+- [AgentChatResponse](https://apis.io/schemas/clarm/clarm-agent-chat-response/)
+- [AgentChatServiceInfo](https://apis.io/schemas/clarm/clarm-agent-chat-service-info/)
+- [DemoBookingRequest](https://apis.io/schemas/clarm/clarm-demo-booking-request/)
+- [TrackEventRequest](https://apis.io/schemas/clarm/clarm-track-event-request/)
+- [TrackEventResponse](https://apis.io/schemas/clarm/clarm-track-event-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Clarm Context](https://apis.io/jsonld/clarm/clarm-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Clarm API Rules](https://apis.io/rules/clarm/clarm-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Clarm Domain Security](https://apis.io/security/clarm/clarm-domain-security/)
+- [Clarm Trust Center](https://apis.io/security/clarm/clarm-trust-center/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.clarm.com)
+- [API reference](https://clarm.com/changelog/)
+- [Blog](https://clarm.com/blog)
+- [Compliance](https://clarm.com/trust/)
+- [Terms of service](https://clarm.com/tos)
+- [Privacy policy](https://clarm.com/privacy)
+- [GitHub](https://github.com/clarm-ai)
+
+## API Evangelist rating
+
+**Kin Score 44.4** — developing · rubric 0.35.0 · scored 2026-12-14
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 65.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 18.6 |
+| Access clarity | 29.8 |
+
+**Agent readiness 54.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 21.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/clarm/](https://apis.io/providers/clarm/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Clarm: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/clarm/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
